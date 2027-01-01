@@ -1,0 +1,33 @@
+from app.models.entities import (
+    AuditLog,
+    Campus,
+    Conversation,
+    Deadline,
+    Department,
+    Document,
+    DocumentChunk,
+    FAQCache,
+    Message,
+    Notification,
+    Ticket,
+    TicketComment,
+    User,
+    UserPreference,
+)
+
+__all__ = [
+    "Campus",
+    "Department",
+    "User",
+    "Document",
+    "DocumentChunk",
+    "Conversation",
+    "Message",
+    "Ticket",
+    "TicketComment",
+    "Notification",
+    "Deadline",
+    "AuditLog",
+    "UserPreference",
+    "FAQCache",
+]

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+  }
+}
+
+.prose-chat p {
+  @apply my-1.5 leading-relaxed;
+}
+.prose-chat ul {
+  @apply list-disc pl-5 my-2 space-y-1;
+}
+.prose-chat ol {
+  @apply list-decimal pl-5 my-2 space-y-1;
+}
+.prose-chat strong {
+  @apply font-semibold text-slate-900;
+}
+.prose-chat a {
+  @apply text-brand-600 underline hover:text-brand-700;
+}
+.prose-chat code {
+  @apply bg-slate-100 text-slate-800 px-1 py-0.5 rounded text-xs;
+}
